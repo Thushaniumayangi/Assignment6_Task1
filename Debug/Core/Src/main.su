@@ -1,0 +1,10 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	16	static,ignoring_inline_asm
+../Core/Src/main.c:99:5:main	8	static
+../Core/Src/main.c:147:6:SystemClock_Config	88	static
+../Core/Src/main.c:193:13:MX_GPIO_Init	32	static
+../Core/Src/main.c:209:6:SequentialTimerCallback	16	static
+../Core/Src/main.c:237:6:StartTask01	16	static
+../Core/Src/main.c:264:6:StartTask02	16	static
+../Core/Src/main.c:290:6:StartTask03	16	static
+../Core/Src/main.c:310:5:_write	32	static
+../Core/Src/main.c:322:6:Error_Handler	4	static,ignoring_inline_asm

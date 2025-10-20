@@ -1,0 +1,10 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	4
+../Core/Src/main.c:99:5:main	1
+../Core/Src/main.c:147:6:SystemClock_Config	3
+../Core/Src/main.c:193:13:MX_GPIO_Init	1
+../Core/Src/main.c:209:6:SequentialTimerCallback	5
+../Core/Src/main.c:237:6:StartTask01	1
+../Core/Src/main.c:264:6:StartTask02	1
+../Core/Src/main.c:290:6:StartTask03	1
+../Core/Src/main.c:310:5:_write	2
+../Core/Src/main.c:322:6:Error_Handler	1
