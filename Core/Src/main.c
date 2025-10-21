@@ -32,38 +32,38 @@
 
 /* Private variables ---------------------------------------------------------*/
 
-/* Definitions for Task1 */
+/* Task1 */
 osThreadId_t Task1Handle;
 const osThreadAttr_t Task1_attributes = {
   .name = "Task1",
   .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
-/* Definitions for Task2 */
+/* Task2 */
 osThreadId_t Task2Handle;
 const osThreadAttr_t Task2_attributes = {
   .name = "Task2",
   .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityLow,
 };
-/* Definitions for Task3 */
+/* Task3 */
 osThreadId_t Task3Handle;
 const osThreadAttr_t Task3_attributes = {
   .name = "Task3",
   .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityLow,
 };
-/* Definitions for Semaphore1 */
+/*Semaphore1 */
 osSemaphoreId_t Semaphore1Handle;
 const osSemaphoreAttr_t Semaphore1_attributes = {
   .name = "Semaphore1"
 };
-/* Definitions for Semaphore2 */
+/*  Semaphore2 */
 osSemaphoreId_t Semaphore2Handle;
 const osSemaphoreAttr_t Semaphore2_attributes = {
   .name = "Semaphore2"
 };
-/* Definitions for Semaphore3 */
+/*  Semaphore3 */
 osSemaphoreId_t Semaphore3Handle;
 const osSemaphoreAttr_t Semaphore3_attributes = {
   .name = "Semaphore3"
